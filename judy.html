@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Judy × 東林 史詩戰歌歌單</title>
+<title>慢生活手記</title>
 <style>body{font-family:system-ui,sans-serif;max-width:720px;margin:0 auto;padding:20px;line-height:1.7;background:#111;color:#eee}a{color:#8ecbff;word-break:break-all}h1{font-size:24px}h2{font-size:18px;margin-top:28px}.song{margin:14px 0}</style></head>
 <body>
-<script>
-(function(){var k='judy-ok';if(sessionStorage.getItem(k)==='1')return;var pw=prompt('請輸入密碼');if(pw==='cbIfkMOoi4ndutKD4Udd'){sessionStorage.setItem(k,'1');}else{document.body.innerHTML='<p style="padding:40px">密碼不對</p>';}})();
-</script>
+<div id="facade"><h1>慢生活手記<span id="dot" style="color:#4caf50;cursor:pointer">●</span></h1><p>記錄日常，慢慢生活。今天天氣不錯，泡一杯茶，看看窗外。</p><p>生活就是這樣，平平淡淡才是真。</p></div>
+<div id="real" style="display:none">
+
 
 <h1>Judy × 東林 史詩戰歌歌單</h1>
 <p>東林分享給 Judy 的歌，每天早上7點、晚上7點（新加坡時間）更新10首。點連結進 YouTube 聽，播放量都查證過。</p>
@@ -26,4 +26,8 @@
 <div class="song">Two Steps From Hell - Victory（約1.86億播放）<br><a href="https://www.youtube.com/watch?v=hKRUPYrAQoE">https://www.youtube.com/watch?v=hKRUPYrAQoE</a><br><iframe width="100%" height="200" src="https://www.youtube.com/embed/hKRUPYrAQoE" frameborder="0" allowfullscreen loading="lazy"></iframe></div>
 <div class="song">2CELLOS - Pirates Of The Caribbean（約1.27億播放）<br><a href="https://www.youtube.com/watch?v=Xj3gU3jACe8">https://www.youtube.com/watch?v=Xj3gU3jACe8</a><br><iframe width="100%" height="200" src="https://www.youtube.com/embed/Xj3gU3jACe8" frameborder="0" allowfullscreen loading="lazy"></iframe></div>
 <div class="song">Two Steps From Hell - Star Sky（約7560萬播放）<br><a href="https://www.youtube.com/watch?v=pICAha0nsb0">https://www.youtube.com/watch?v=pICAha0nsb0</a><br><iframe width="100%" height="200" src="https://www.youtube.com/embed/pICAha0nsb0" frameborder="0" allowfullscreen loading="lazy"></iframe></div>
+</div>
+<script>
+(function(){var n=0,t=0;document.getElementById('dot').onclick=function(){var now=Date.now();if(now-t>3000)n=0;t=now;n++;if(n>=5){n=0;var pw=prompt('請輸入密碼');if(pw==='cbIfkMOoi4ndutKD4Udd'){document.getElementById('facade').style.display='none';document.getElementById('real').style.display='block';}}}})();
+</script>
 </body></html>
